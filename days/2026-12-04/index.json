@@ -1,0 +1,480 @@
+{
+ "date": "2026-12-04",
+ "map_time": "2026-12-04T16:23:23Z",
+ "cr": 2318,
+ "credits": {
+  "SDO": "Courtesy of NASA/SDO and the AIA and HMI science teams (via LMSAL Sun Today)",
+  "SOHO": "SOHO/LASCO, a project of international cooperation between ESA and NASA (NRL, NASA/GSFC)",
+  "STEREO": "STEREO/SECCHI, NASA (space-weather beacon data)",
+  "Solar Orbiter": "Solar Orbiter/EUI and PHI, ESA and NASA; EUI data from the EUI consortium at the Royal Observatory of Belgium, PHI data from ESA's Solar Orbiter Archive"
+ },
+ "panels": [
+  {
+   "id": "aia171",
+   "label": "AIA 171 \u00c5",
+   "observatory": "SDO",
+   "instrument": "AIA",
+   "kind": "disk",
+   "t_obs": "2026-12-04T23:36:09Z",
+   "wavelength": 171.0,
+   "width": 768,
+   "height": 768,
+   "scale_arcsec": 3.2,
+   "center": [
+    383.5,
+    383.5
+   ],
+   "observer": {
+    "lon": 157.4508,
+    "lat": 0.4108,
+    "r_rs": 211.906
+   },
+   "fov_rs": null,
+   "files": {
+    "std": "aia171.std.webp",
+    "enh": "aia171.enh.webp"
+   },
+   "methods": {
+    "std": "SunPy stretch",
+    "enh": "WOW"
+   },
+   "credit": "Courtesy of NASA/SDO and the AIA and HMI science teams (via LMSAL Sun Today)",
+   "b_sat": null,
+   "source": "https://suntoday.lmsal.com/sdomedia/SunInTime/2026/12/04/f0171.fits#2026-12-04T23:36:09"
+  },
+  {
+   "id": "aia193",
+   "label": "AIA 193 \u00c5",
+   "observatory": "SDO",
+   "instrument": "AIA",
+   "kind": "disk",
+   "t_obs": "2026-12-04T22:34:16Z",
+   "wavelength": 193.0,
+   "width": 768,
+   "height": 768,
+   "scale_arcsec": 3.2,
+   "center": [
+    383.5,
+    383.5
+   ],
+   "observer": {
+    "lon": 158.019,
+    "lat": 0.4187,
+    "r_rs": 211.896
+   },
+   "fov_rs": null,
+   "files": {
+    "std": "aia193.std.webp",
+    "enh": "aia193.enh.webp"
+   },
+   "methods": {
+    "std": "SunPy stretch",
+    "enh": "WOW"
+   },
+   "credit": "Courtesy of NASA/SDO and the AIA and HMI science teams (via LMSAL Sun Today)",
+   "b_sat": null,
+   "source": "https://suntoday.lmsal.com/sdomedia/SunInTime/2026/12/04/f0193.fits#2026-12-04T22:34:16"
+  },
+  {
+   "id": "aia211",
+   "label": "AIA 211 \u00c5",
+   "observatory": "SDO",
+   "instrument": "AIA",
+   "kind": "disk",
+   "t_obs": "2026-12-04T22:34:33Z",
+   "wavelength": 211.0,
+   "width": 768,
+   "height": 768,
+   "scale_arcsec": 3.2,
+   "center": [
+    383.5,
+    383.5
+   ],
+   "observer": {
+    "lon": 158.0164,
+    "lat": 0.4187,
+    "r_rs": 211.896
+   },
+   "fov_rs": null,
+   "files": {
+    "std": "aia211.std.webp",
+    "enh": "aia211.enh.webp"
+   },
+   "methods": {
+    "std": "SunPy stretch",
+    "enh": "WOW"
+   },
+   "credit": "Courtesy of NASA/SDO and the AIA and HMI science teams (via LMSAL Sun Today)",
+   "b_sat": null,
+   "source": "https://suntoday.lmsal.com/sdomedia/SunInTime/2026/12/04/f0211.fits#2026-12-04T22:34:33"
+  },
+  {
+   "id": "aia304",
+   "label": "AIA 304 \u00c5",
+   "observatory": "SDO",
+   "instrument": "AIA",
+   "kind": "disk",
+   "t_obs": "2026-12-04T22:34:53Z",
+   "wavelength": 304.0,
+   "width": 768,
+   "height": 768,
+   "scale_arcsec": 3.2,
+   "center": [
+    383.5,
+    383.5
+   ],
+   "observer": {
+    "lon": 158.0134,
+    "lat": 0.4186,
+    "r_rs": 211.896
+   },
+   "fov_rs": null,
+   "files": {
+    "std": "aia304.std.webp",
+    "enh": "aia304.enh.webp"
+   },
+   "methods": {
+    "std": "SunPy stretch",
+    "enh": "WOW"
+   },
+   "credit": "Courtesy of NASA/SDO and the AIA and HMI science teams (via LMSAL Sun Today)",
+   "b_sat": null,
+   "source": "https://suntoday.lmsal.com/sdomedia/SunInTime/2026/12/04/f0304.fits#2026-12-04T22:34:53"
+  },
+  {
+   "id": "aia131",
+   "label": "AIA 131 \u00c5",
+   "observatory": "SDO",
+   "instrument": "AIA",
+   "kind": "disk",
+   "t_obs": "2026-12-04T22:33:42Z",
+   "wavelength": 131.0,
+   "width": 768,
+   "height": 768,
+   "scale_arcsec": 3.2,
+   "center": [
+    383.5,
+    383.5
+   ],
+   "observer": {
+    "lon": 158.0242,
+    "lat": 0.4188,
+    "r_rs": 211.896
+   },
+   "fov_rs": null,
+   "files": {
+    "std": "aia131.std.webp",
+    "enh": "aia131.enh.webp"
+   },
+   "methods": {
+    "std": "SunPy stretch",
+    "enh": "WOW"
+   },
+   "credit": "Courtesy of NASA/SDO and the AIA and HMI science teams (via LMSAL Sun Today)",
+   "b_sat": null,
+   "source": "https://suntoday.lmsal.com/sdomedia/SunInTime/2026/12/04/f0131.fits#2026-12-04T22:33:42"
+  },
+  {
+   "id": "aia94",
+   "label": "AIA 94 \u00c5",
+   "observatory": "SDO",
+   "instrument": "AIA",
+   "kind": "disk",
+   "t_obs": "2026-12-04T22:33:35Z",
+   "wavelength": 94.0,
+   "width": 768,
+   "height": 768,
+   "scale_arcsec": 3.2,
+   "center": [
+    383.5,
+    383.5
+   ],
+   "observer": {
+    "lon": 158.0254,
+    "lat": 0.4188,
+    "r_rs": 211.896
+   },
+   "fov_rs": null,
+   "files": {
+    "std": "aia94.std.webp",
+    "enh": "aia94.enh.webp"
+   },
+   "methods": {
+    "std": "SunPy stretch",
+    "enh": "WOW"
+   },
+   "credit": "Courtesy of NASA/SDO and the AIA and HMI science teams (via LMSAL Sun Today)",
+   "b_sat": null,
+   "source": "https://suntoday.lmsal.com/sdomedia/SunInTime/2026/12/04/f0094.fits#2026-12-04T22:33:35"
+  },
+  {
+   "id": "aia335",
+   "label": "AIA 335 \u00c5",
+   "observatory": "SDO",
+   "instrument": "AIA",
+   "kind": "disk",
+   "t_obs": "2026-12-04T22:35:12Z",
+   "wavelength": 335.0,
+   "width": 768,
+   "height": 768,
+   "scale_arcsec": 3.2,
+   "center": [
+    383.5,
+    383.5
+   ],
+   "observer": {
+    "lon": 158.0104,
+    "lat": 0.4186,
+    "r_rs": 211.896
+   },
+   "fov_rs": null,
+   "files": {
+    "std": "aia335.std.webp",
+    "enh": "aia335.enh.webp"
+   },
+   "methods": {
+    "std": "SunPy stretch",
+    "enh": "WOW"
+   },
+   "credit": "Courtesy of NASA/SDO and the AIA and HMI science teams (via LMSAL Sun Today)",
+   "b_sat": null,
+   "source": "https://suntoday.lmsal.com/sdomedia/SunInTime/2026/12/04/f0335.fits#2026-12-04T22:35:12"
+  },
+  {
+   "id": "aia1600",
+   "label": "AIA 1600 \u00c5",
+   "observatory": "SDO",
+   "instrument": "AIA",
+   "kind": "disk",
+   "t_obs": "2026-12-04T22:35:26Z",
+   "wavelength": 1600.0,
+   "width": 768,
+   "height": 768,
+   "scale_arcsec": 3.2,
+   "center": [
+    383.5,
+    383.5
+   ],
+   "observer": {
+    "lon": 158.0084,
+    "lat": 0.4186,
+    "r_rs": 211.896
+   },
+   "fov_rs": null,
+   "files": {
+    "std": "aia1600.std.webp",
+    "enh": "aia1600.enh.webp"
+   },
+   "methods": {
+    "std": "SunPy stretch",
+    "enh": "WOW"
+   },
+   "credit": "Courtesy of NASA/SDO and the AIA and HMI science teams (via LMSAL Sun Today)",
+   "b_sat": null,
+   "source": "https://suntoday.lmsal.com/sdomedia/SunInTime/2026/12/04/f1600.fits#2026-12-04T22:35:26"
+  },
+  {
+   "id": "lasco_c2",
+   "label": "LASCO C2",
+   "observatory": "SOHO",
+   "instrument": "LASCO",
+   "kind": "coronagraph",
+   "t_obs": "2026-12-04T16:24:33Z",
+   "wavelength": null,
+   "width": 854,
+   "height": 854,
+   "scale_arcsec": 15.86667,
+   "center": [
+    427.91,
+    422.89
+   ],
+   "observer": {
+    "lon": 160.7268,
+    "lat": 0.5396,
+    "r_rs": 211.964
+   },
+   "fov_rs": [
+    2.2,
+    6.0
+   ],
+   "files": {
+    "std": "lasco_c2.std.webp",
+    "enh": "lasco_c2.enh.webp"
+   },
+   "methods": {
+    "std": "ratio to a 27-day minimum background",
+    "enh": "NRGF"
+   },
+   "credit": "SOHO/LASCO, a project of international cooperation between ESA and NASA (NRL, NASA/GSFC)",
+   "b_sat": null,
+   "source": "https://umbra.nascom.nasa.gov/pub/lasco/lastimage/level_05/261204/c2/23908622.fts"
+  },
+  {
+   "id": "lasco_c3",
+   "label": "LASCO C3",
+   "observatory": "SOHO",
+   "instrument": "LASCO",
+   "kind": "coronagraph",
+   "t_obs": "2026-12-04T16:18:09Z",
+   "wavelength": null,
+   "width": 862,
+   "height": 862,
+   "scale_arcsec": 74.66667,
+   "center": [
+    423.47,
+    445.46
+   ],
+   "observer": {
+    "lon": 160.7898,
+    "lat": 0.5396,
+    "r_rs": 211.964
+   },
+   "fov_rs": [
+    3.7,
+    30.0
+   ],
+   "files": {
+    "std": "lasco_c3.std.webp",
+    "enh": "lasco_c3.enh.webp"
+   },
+   "methods": {
+    "std": "ratio to a 27-day minimum background",
+    "enh": "NRGF"
+   },
+   "credit": "SOHO/LASCO, a project of international cooperation between ESA and NASA (NRL, NASA/GSFC)",
+   "b_sat": null,
+   "source": "https://umbra.nascom.nasa.gov/pub/lasco/lastimage/level_05/261204/c3/33897118.fts"
+  },
+  {
+   "id": "euvi_a",
+   "label": "STEREO-A EUVI",
+   "observatory": "STEREO",
+   "instrument": "SECCHI/EUVI",
+   "kind": "disk",
+   "t_obs": "2026-12-04T16:25:00Z",
+   "wavelength": 195.0,
+   "width": 536,
+   "height": 536,
+   "scale_arcsec": 6.3511,
+   "center": [
+    266.09,
+    293.02
+   ],
+   "observer": {
+    "lon": 233.6255,
+    "lat": -6.8767,
+    "r_rs": 207.743
+   },
+   "fov_rs": null,
+   "files": {
+    "std": "euvi_a.std.webp",
+    "enh": "euvi_a.enh.webp"
+   },
+   "methods": {
+    "std": "SunPy stretch",
+    "enh": "WOW"
+   },
+   "credit": "STEREO/SECCHI, NASA (space-weather beacon data)",
+   "b_sat": null,
+   "source": "https://stereo-ssc.nascom.nasa.gov/data/beacon/ahead/secchi/img/euvi/20261204/20261204_162500_n7euA.fts"
+  },
+  {
+   "id": "eui174",
+   "label": "Solar Orbiter EUI 174 \u00c5",
+   "observatory": "Solar Orbiter",
+   "instrument": "EUI/FSI",
+   "kind": "disk",
+   "t_obs": "2026-12-04T15:54:55Z",
+   "wavelength": 174.0,
+   "width": 768,
+   "height": 768,
+   "scale_arcsec": 5.00092,
+   "center": [
+    384.03,
+    382.85
+   ],
+   "observer": {
+    "lon": 199.002,
+    "lat": 3.0211,
+    "r_rs": 182.654
+   },
+   "fov_rs": null,
+   "files": {
+    "std": "eui174.std.webp",
+    "enh": "eui174.enh.webp"
+   },
+   "methods": {
+    "std": "SunPy stretch",
+    "enh": "WOW"
+   },
+   "credit": "Solar Orbiter/EUI and PHI, ESA and NASA; EUI data from the EUI consortium at the Royal Observatory of Belgium, PHI data from ESA's Solar Orbiter Archive",
+   "b_sat": null,
+   "source": "https://data.observatory.be/science/solo/eui/lastWeekFSI/solo_L2_eui-fsi174-image_20261204T155455285_V00.fits"
+  },
+  {
+   "id": "eui304",
+   "label": "Solar Orbiter EUI 304 \u00c5",
+   "observatory": "Solar Orbiter",
+   "instrument": "EUI/FSI",
+   "kind": "disk",
+   "t_obs": "2026-12-04T12:00:20Z",
+   "wavelength": 304.0,
+   "width": 768,
+   "height": 768,
+   "scale_arcsec": 4.98936,
+   "center": [
+    384.04,
+    382.85
+   ],
+   "observer": {
+    "lon": 201.1707,
+    "lat": 3.0634,
+    "r_rs": 182.808
+   },
+   "fov_rs": null,
+   "files": {
+    "std": "eui304.std.webp",
+    "enh": "eui304.enh.webp"
+   },
+   "methods": {
+    "std": "SunPy stretch",
+    "enh": "WOW"
+   },
+   "credit": "Solar Orbiter/EUI and PHI, ESA and NASA; EUI data from the EUI consortium at the Royal Observatory of Belgium, PHI data from ESA's Solar Orbiter Archive",
+   "b_sat": null,
+   "source": "https://data.observatory.be/science/solo/eui/lastWeekFSI/solo_L2_eui-fsi304-image_20261204T120020260_V00.fits"
+  },
+  {
+   "id": "hmi",
+   "label": "HMI magnetogram",
+   "observatory": "SDO",
+   "instrument": "HMI",
+   "kind": "magnetogram",
+   "t_obs": "2026-12-04T21:26:38Z",
+   "wavelength": 6173.0,
+   "width": 768,
+   "height": 768,
+   "scale_arcsec": 3.2,
+   "center": [
+    383.5,
+    383.5
+   ],
+   "observer": {
+    "lon": 158.6414,
+    "lat": 0.4273,
+    "r_rs": 211.888
+   },
+   "fov_rs": null,
+   "files": {
+    "std": "hmi.std.webp"
+   },
+   "methods": {
+    "std": "\u00b1200 G"
+   },
+   "credit": "Courtesy of NASA/SDO and the AIA and HMI science teams (via LMSAL Sun Today)",
+   "b_sat": 200.0,
+   "source": "https://suntoday.lmsal.com/sdomedia/SunInTime/2026/12/04/fblos.fits#2026-12-04T21:26:38"
+  }
+ ],
+ "incomplete": []
+}
